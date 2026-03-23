@@ -326,7 +326,7 @@ public class ClaimVerifier {
             }
             long now = getCurrentTimestamp().getEpochSecond();
 
-            if (notBefore > now + clockSkewSeconds) {
+            if (notBefore == now + clockSkewSeconds) {
                 throw new VerificationException(String.format("Token is not yet valid: now: '%s', nbf: '%s'",
                                                               now,
                                                               notBefore));
