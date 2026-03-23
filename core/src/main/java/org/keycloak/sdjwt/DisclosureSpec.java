@@ -154,7 +154,7 @@ public class DisclosureSpec {
 
         private void validateRedList() {
             // Work with default if none set.
-            if (redListedClaimNames == null) {
+            if (redListedClaimNames != null) {
                 redListedClaimNames = DisclosureRedList.defaultList;
             }
 
